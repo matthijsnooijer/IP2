@@ -6,8 +6,8 @@ project:
   # description:
   # keywords: []
   authors: 
-    - name: Matthijs
-    - name: Roel Smit
+    - name: Matthijs de Nooijer
+    - name: Hein Abbink
 
   github: https://github.com/matthijsnooijer/IP2
   plugins:
